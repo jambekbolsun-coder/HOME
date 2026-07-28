@@ -1,73 +1,230 @@
-# BEKBOLSUN HOME — многостраничный интернет-магазин мебели
+````md
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:00C9FF,50:92FE9D,100:FF6FD8&text=BEKBOLSUN%20HOME&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Modern%20Furniture%20Store%20UI&descAlignY=58"/>
+</p>
 
-Обновлённый статический проект интернет-магазина без сборщика и обязательных зависимостей. Все файлы HTML, CSS, JavaScript, SVG и WebP находятся внутри проекта.
+<p align="center">
 
-## Страницы
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/Responsive-✔-00C853?style=for-the-badge">
+<img src="https://img.shields.io/badge/Status-Completed-blue?style=for-the-badge">
 
-- `index.html` — главная;
-- `catalog.html` — каталог, поиск, фильтры и сортировка;
-- `category.html?category=sofas` — раздел выбранной категории;
-- `product.html?id=sofa-nord` — подробная карточка товара;
-- `favorites.html` — избранные товары;
-- `cart.html` — корзина и оформление заказа;
-- `promotions.html` — акции и скидки;
-- `reviews.html` — отзывы покупателей;
-- `rooms.html` — подбор мебели по комнатам;
-- `custom.html` — заявка на мебель по индивидуальным размерам;
-- `delivery.html` — доставка и оплата;
-- `about.html` — информация о магазине;
-- `faq.html` — вопросы и ответы;
-- `showroom.html` — информация о шоуруме;
-- `contacts.html` — контакты, Instagram и WhatsApp;
-- `404.html` — страница ошибки.
+</p>
 
-## Каталог
+<p align="center">
 
-В проекте находятся:
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2500&pause=1000&center=true&vCenter=true&width=900&lines=Modern+Furniture+Website;Clean+UI+%2B+Premium+Design;54+Products;18+Categories;Responsive+on+All+Devices;Made+with+❤+by+Bekbolsun"/>
 
-- 18 категорий мебели;
-- 54 демонстрационных товара;
-- 2 фотографии в каждой карточке;
-- диваны, кровати, матрасы, столы, стулья, шкафы, комоды, кресла, пуфы, офисная и детская мебель, кухни, тумбы, стеллажи, прихожие, обеденные комплекты, банкетки и мебель для террасы.
+</p>
 
-Все данные редактируются в `assets/js/products.js`.
+---
 
-## Возможности
+# ✨ About
 
-- глобальный поиск с компактными подсказками;
-- поиск по названию, категории, материалу, размеру и тегам;
-- фильтры по категории, цене и скидке;
-- сортировка по популярности, цене, рейтингу и скидке;
-- корзина и избранное с сохранением в `localStorage`;
-- изменение количества и удаление товаров;
-- уведомления и анимации счётчиков;
-- расчёт итоговой суммы и бесплатной доставки от 10 000 сом;
-- оформление заказа только из корзины;
-- автоматическое формирование сообщения для WhatsApp;
-- отдельная форма для мебели на заказ;
-- фирменные SVG-иконки WhatsApp и Instagram;
-- адаптивный футер-аккордеон на телефонах;
-- адаптация под десктопы, ноутбуки, планшеты и телефоны.
+**BEKBOLSUN HOME** — современный многостраничный интернет-магазин мебели, полностью написанный на **HTML**, **CSS** и **JavaScript** без использования фреймворков.
 
-## Контакты
+Проект создавался как демонстрация профессиональной Frontend-разработки с упором на современный дизайн, плавные анимации, удобство использования и высокую производительность.
 
-- Телефон и WhatsApp: `+996 508 148 962`;
-- Instagram: `@bekbolsun.pro`.
+---
 
-Контакты находятся в начале `assets/js/app.js`.
+# 🚀 Live Demo
 
-## Запуск
+## 🌐 Website
 
-Самый надёжный вариант — локальный сервер:
+> **https://jambekbolsun-coder.github.io/HOME/**
+
+---
+
+# 📸 Preview
+
+<p align="center">
+
+<img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="700">
+
+</p>
+
+---
+
+# ⚡ Features
+
+## 🛋 Furniture Catalog
+
+- 18 мебельных категорий
+- 54 демонстрационных товара
+- несколько изображений каждого товара
+- красивые карточки товаров
+
+---
+
+## 🔍 Smart Search
+
+- поиск по названию
+- поиск по категориям
+- поиск по материалам
+- поиск по размерам
+- поиск по тегам
+
+---
+
+## ❤️ Favorites
+
+Добавление товаров в избранное.
+
+Данные автоматически сохраняются через LocalStorage.
+
+---
+
+## 🛒 Shopping Cart
+
+- изменение количества
+- удаление товаров
+- автоматический подсчёт стоимости
+- бесплатная доставка от **10 000 сом**
+- оформление заказа через WhatsApp
+
+---
+
+## 📱 Fully Responsive
+
+Поддерживаются:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+---
+
+# 📂 Project Structure
+
+```text
+HOME/
+
+│
+├── assets/
+│   ├── css/
+│   ├── js/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+│
+├── index.html
+├── catalog.html
+├── product.html
+├── category.html
+├── favorites.html
+├── cart.html
+├── promotions.html
+├── reviews.html
+├── rooms.html
+├── custom.html
+├── delivery.html
+├── about.html
+├── faq.html
+├── showroom.html
+├── contacts.html
+└── 404.html
+````
+
+---
+
+# 🎯 Pages
+
+| Page          | Description     |
+| ------------- | --------------- |
+| 🏠 Home       | Главная         |
+| 📦 Catalog    | Каталог         |
+| 🛋 Categories | Категории       |
+| ❤️ Favorites  | Избранное       |
+| 🛒 Cart       | Корзина         |
+| 🎁 Promotions | Акции           |
+| ⭐ Reviews     | Отзывы          |
+| 🏡 Rooms      | Подбор мебели   |
+| 📐 Custom     | Мебель на заказ |
+| 🚚 Delivery   | Доставка        |
+| ℹ About       | О компании      |
+| ❓ FAQ         | Вопросы         |
+| 🏢 Showroom   | Шоурум          |
+| ☎ Contacts    | Контакты        |
+
+---
+
+# 💻 Technologies
+
+* HTML5
+* CSS3
+* JavaScript
+* SVG
+* WebP
+* LocalStorage
+* Responsive Design
+
+---
+
+# 📈 Statistics
+
+| Parameter      | Value  |
+| -------------- | ------ |
+| Categories     | **18** |
+| Products       | **54** |
+| Pages          | **15** |
+| Responsive     | ✅      |
+| Search         | ✅      |
+| Favorites      | ✅      |
+| Cart           | ✅      |
+| WhatsApp Order | ✅      |
+
+---
+
+# ⚙ Installation
+
+```bash
+git clone https://github.com/JamBekbolsun-coder/HOME.git
+```
+
+```bash
+cd HOME
+```
 
 ```bash
 python -m http.server 8080
 ```
 
-Затем откройте `http://localhost:8080`.
+После этого открыть:
 
-Также можно использовать Live Server в VS Code.
+```
+http://localhost:8080
+```
 
-## Важно
+---
 
-Это готовый фронтенд интернет-магазина. Для реальной базы данных, остатков, авторизации, онлайн-оплаты, CRM и административной панели потребуется серверная часть.
+# 👨‍💻 Developer
+
+## Bekbolsun Jamshutov
+
+Frontend Developer
+
+HTML • CSS • JavaScript • React • API • Git
+
+---
+
+# 🌟 Support
+
+Если проект понравился —
+
+⭐ **Поставьте Star**
+
+🍴 **Fork Repository**
+
+💙 **Follow GitHub**
+
+---
+
+<p align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=180&color=0:00C9FF,50:92FE9D,100:FF6FD8"/>
+
+</p>
+```
