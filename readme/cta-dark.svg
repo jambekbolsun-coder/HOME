@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Explore the collection">
+  <defs>
+    <radialGradient id="glow"><stop stop-color="#E8C36E" stop-opacity=".32"/><stop offset="1" stop-color="#E8C36E" stop-opacity="0"/></radialGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#C99335"/><stop offset=".5" stop-color="#E8C36E"/><stop offset="1" stop-color="#C99335"/></linearGradient>
+  </defs>
+  <rect width="1200" height="310" rx="32" fill="#14231D"/>
+  <circle cx="600" cy="160" r="290" fill="url(#glow)"/>
+  <rect x="25" y="25" width="1150" height="260" rx="27" fill="#1D3B2F" stroke="#C99335" stroke-opacity=".42"/>
+  <text x="600" y="108" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="4.2" fill="#C99335">EXPLORE THE COLLECTION</text>
+  <text x="600" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" fill="#F6F3EC">Furniture designed for modern living.</text>
+  <rect x="458" y="194" width="284" height="58" rx="17" fill="url(#gold)"/>
+  <text x="600" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="900" letter-spacing="2.1" fill="#171A17">OPEN LIVE STORE  →</text>
+  <text x="600" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#BCC5BF">BEKBOLSUN HOME · Premium Furniture Experience</text>
+</svg>

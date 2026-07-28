@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="260" viewBox="0 0 1400 260" role="img" aria-label="BEKBOLSUN HOME footer">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0B1611"/><stop offset=".52" stop-color="#14231D"/><stop offset="1" stop-color="#1D3B2F"/></linearGradient>
+    <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#C99335" stop-opacity="0"/><stop offset=".5" stop-color="#E8C36E"/><stop offset="1" stop-color="#C99335" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M0 74C230 4 390 114 620 66C850 18 1040 4 1400 82V260H0Z" fill="url(#bg)"/>
+  <path d="M0 74C230 4 390 114 620 66C850 18 1040 4 1400 82" fill="none" stroke="#C99335" stroke-opacity=".52" stroke-width="2"/>
+  <rect x="-260" y="54" width="220" height="2" fill="url(#gold)">
+    <animate attributeName="x" values="-260;1440" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(515 112)">
+    <text x="185" y="0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="900" letter-spacing="2" fill="#F6F3EC">BEKBOLSUN HOME</text>
+    <text x="185" y="39" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1" fill="#B8C2BC">Designed &amp; developed with pure vanilla code</text>
+    <path d="M72 66h226" stroke="url(#gold)" stroke-width="2"/>
+    <text x="185" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.4" fill="#E8C36E">STAR THIS REPOSITORY</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="340" viewBox="0 0 440 340" role="img" aria-label="Repository languages: HTML, CSS and JavaScript">
+  <rect width="440" height="340" rx="25" fill="#14231D" stroke="#315B49"/>
+  <text x="38" y="48" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" letter-spacing="2.4" fill="#C99335">TOP LANGUAGES</text>
+  <text x="38" y="77" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#F6F3EC">Pure vanilla frontend</text>
+  
+        <g transform="translate(38 106)">
+          <rect width="360" height="48" rx="15" fill="#1D3B2F" stroke="#315B49"/>
+          <circle cx="26" cy="24" r="7" fill="#E34F26"/>
+          <text x="48" y="30" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#F6F3EC">HTML</text>
+          <path d="M264 24h68" stroke="#E34F26" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+        </g>
+        <g transform="translate(38 170)">
+          <rect width="360" height="48" rx="15" fill="#1D3B2F" stroke="#315B49"/>
+          <circle cx="26" cy="24" r="7" fill="#1572B6"/>
+          <text x="48" y="30" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#F6F3EC">CSS</text>
+          <path d="M264 24h68" stroke="#1572B6" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+        </g>
+        <g transform="translate(38 234)">
+          <rect width="360" height="48" rx="15" fill="#1D3B2F" stroke="#315B49"/>
+          <circle cx="26" cy="24" r="7" fill="#F7DF1E"/>
+          <text x="48" y="30" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" fill="#F6F3EC">JavaScript</text>
+          <path d="M264 24h68" stroke="#F7DF1E" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+        </g>
+  <text x="38" y="317" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#B9C2BC">Repository technology map · no invented percentages</text>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+  <title id="title">BEKBOLSUN HOME — Premium Furniture Experience</title>
+  <desc id="desc">Animated premium furniture brand header in forest green and gold.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F6F3EC"/>
+      <stop offset=".55" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#ECE6D8"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#C99335"/>
+      <stop offset=".48" stop-color="#E8C36E"/>
+      <stop offset="1" stop-color="#C99335"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#E8C36E" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#E8C36E" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#07100C" flood-opacity=".12"/>
+    </filter>
+    <clipPath id="frame"><rect x="28" y="28" width="1344" height="464" rx="34"/></clipPath>
+  </defs>
+
+  <rect width="1400" height="520" rx="38" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <circle cx="1125" cy="210" r="340" fill="url(#spot)" filter="url(#glow)">
+      <animate attributeName="cx" values="1030;1180;1030" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".72;1;.72" dur="8s" repeatCount="indefinite"/>
+    </circle>
+
+    <g opacity=".17" fill="none" stroke="#315B49" stroke-width="1">
+      <path d="M770 60H1360M770 110H1360M770 160H1360M770 210H1360M770 260H1360M770 310H1360M770 360H1360M770 410H1360M820 20V500M900 20V500M980 20V500M1060 20V500M1140 20V500M1220 20V500M1300 20V500"/>
+      <path d="M765 454C880 345 1040 328 1188 382C1262 409 1325 418 1405 388"/>
+    </g>
+
+    <g transform="translate(92 82)">
+      <g fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 24c0-9 7-16 16-16h34c9 0 16 7 16 16v22H10z"/>
+        <path d="M7 45h72c6 0 10 4 10 10v12H-2V55c0-6 4-10 9-10Z"/>
+        <path d="M8 67v28M78 67v28M23 67v13h42V67"/>
+      </g>
+      <text x="110" y="34" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="800" letter-spacing="1.4" fill="#171A17">BEKBOLSUN</text>
+      <text x="112" y="66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="8" fill="#C99335">HOME</text>
+    </g>
+
+    <g transform="translate(92 213)">
+      <text x="0" y="0" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" letter-spacing="-2.5" fill="#171A17">Premium Furniture</text>
+      <text x="0" y="73" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" letter-spacing="-2.5" fill="#171A17">Experience</text>
+      <rect x="0" y="105" width="90" height="3" rx="2" fill="url(#gold)"/>
+      <text x="0" y="150" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="4.2" fill="#C99335">PREMIUM FURNITURE EXPERIENCE</text>
+      <text x="0" y="188" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#667269">Built with pure HTML, CSS &amp; JavaScript</text>
+    </g>
+
+    <g transform="translate(810 92)" filter="url(#shadow)">
+      <path d="M88 328V116C88 56 136 8 196 8H438" fill="none" stroke="#315B49" stroke-width="2"/>
+      <path d="M120 328V136C120 82 162 40 216 40H438" fill="none" stroke="#315B49" stroke-width="1.5" opacity=".62"/>
+      <rect x="145" y="92" width="336" height="250" rx="28" fill="#EFE5D0" stroke="#315B49" stroke-width="2"/>
+
+      <g fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity=".24">
+        <path d="M192 236v-50c0-31 25-56 56-56h130c31 0 56 25 56 56v50"/>
+        <path d="M168 226c0-14 11-25 25-25s25 11 25 25v56h190v-56c0-14 11-25 25-25s25 11 25 25v82H168z"/>
+        <path d="M188 308v22M438 308v22M218 282v-45h190v45"/>
+        <path d="M526 315V138M500 138h52M510 138c0-35 13-58 34-75"/>
+        <path d="M58 304c34-5 54-31 58-74c23 33 30 67 18 102M91 321v-57"/>
+      </g>
+
+      <g fill="none" stroke="url(#gold)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1500" stroke-dashoffset="1500">
+        <path d="M192 236v-50c0-31 25-56 56-56h130c31 0 56 25 56 56v50"/>
+        <path d="M168 226c0-14 11-25 25-25s25 11 25 25v56h190v-56c0-14 11-25 25-25s25 11 25 25v82H168z"/>
+        <path d="M188 308v22M438 308v22M218 282v-45h190v45"/>
+        <path d="M526 315V138M500 138h52M510 138c0-35 13-58 34-75"/>
+        <path d="M58 304c34-5 54-31 58-74c23 33 30 67 18 102M91 321v-57"/>
+        <animate attributeName="stroke-dashoffset" from="1500" to="0" dur="4.8s" begin=".2s" fill="freeze"/>
+      </g>
+      <ellipse cx="316" cy="346" rx="205" ry="18" fill="#07100C" opacity=".16"/>
+    </g>
+
+    <g fill="#C99335" opacity=".52">
+      <circle cx="742" cy="78" r="2.2"><animate attributeName="opacity" values=".2;.75;.2" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="1318" cy="96" r="2.6"><animate attributeName="opacity" values=".7;.2;.7" dur="6.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1260" cy="430" r="2"><animate attributeName="opacity" values=".2;.8;.2" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="780" cy="438" r="2.4"><animate attributeName="opacity" values=".75;.15;.75" dur="6s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <rect x="-220" y="27" width="170" height="466" fill="url(#gold)" opacity=".1" transform="skewX(-18)">
+      <animate attributeName="x" values="-300;1600" dur="10s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="28.5" y="28.5" width="1343" height="463" rx="33.5" fill="none" stroke="#C99335" stroke-opacity=".32"/>
+</svg>

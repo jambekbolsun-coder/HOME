@@ -1,0 +1,10 @@
+BEKBOLSUN HOME README PACKAGE
+
+Replace:
+- README.md
+
+Add:
+- assets/readme/*
+- .github/workflows/readme-stats.yml
+
+The website source code is not modified.
